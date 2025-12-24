@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Background Repeat Y</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* Repeat in all directions */
+.box1 {
+  height: 200px;
+  background-image: url("https://picsum.photos/id/1015/100/100");
+  background-repeat: repeat;
+  border: 2px solid black;
+}
+
+/* Repeat horizontally */
+.box2 {
+  height: 200px;
+  background-image: url("https://picsum.photos/id/1025/100/100");
+  background-repeat: repeat-x;
+  border: 2px solid black;
+}
+
+/* Repeat vertically (FIXED) */
+.box3 {
+  height: 600px;            /* Increased height */
+  background-image: url("https://picsum.photos/id/1035/100/100");
+  background-repeat: repeat-y;
+  border: 2px solid black;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box1">Repeat</div>
+<div class="box2">Repeat-X</div>
+<div class="box3">Repeat-Y</div>
+
+</body>
+</html>

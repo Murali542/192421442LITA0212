@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Background GIF Example</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+
+        .gif-container {
+            /* Background GIF */
+            background-image: url('https://media.giphy.com/media/l0HlSNOxJB956qwfK/giphy.gif');
+            background-repeat: no-repeat;
+            background-size: cover; /* cover the whole container */
+            background-position: center;
+
+            /* Dimensions */
+            width: 80%;
+            height: 400px;
+            margin: 50px auto;
+            
+            /* Transparency */
+            opacity: 0.8;
+
+            /* Border and rounded corners */
+            border: 5px solid #3498db;
+            border-radius: 15px;
+
+            /* Transition effect */
+            transition: all 0.5s ease-in-out;
+
+            /* Text styling */
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        /* Hover effect: change transparency and scale */
+        .gif-container:hover {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 30px;
+            color: #2c3e50;
+        }
+
+        p {
+            text-align: center;
+            font-size: 18px;
+            margin-top: 20px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Background GIF Demo</h1>
+    <p>Hover over the box to see transition effects and altered transparency.</p>
+
+    <div class="gif-container">
+        GIF Background Box
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relative vs Absolute Positioning Demo</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header>
+        <h1>CSS Positioning Demo</h1>
+        <p>Understanding Relative and Absolute Positioning</p>
+    </header>
+
+    <main>
+        <!-- Relative Positioning Section -->
+        <section class="container relative-section">
+            <h2>Relative Positioning</h2>
+            <div class="relative-box">
+                <div class="relative-child">Child 1</div>
+                <div class="relative-child child2">Child 2</div>
+                <div class="relative-child child3">Child 3</div>
+            </div>
+            <p class="description">
+                These elements are positioned <strong>relative</strong> to their normal position. The space they occupy is still reserved.
+            </p>
+        </section>
+
+        <!-- Absolute Positioning Section -->
+        <section class="container absolute-section">
+            <h2>Absolute Positioning</h2>
+            <div class="absolute-box">
+                <div class="absolute-child">Child A</div>
+                <div class="absolute-child childB">Child B</div>
+                <div class="absolute-child childC">Child C</div>
+            </div>
+            <p class="description">
+                These elements are positioned <strong>absolute</strong> relative to the parent container. They can overlap each other and ignore normal flow.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 CSS Positioning Demo
+    </footer>
+</body>
+</html>

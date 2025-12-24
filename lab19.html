@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emojis with Fixed Size</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background: #f0f8ff;
+        }
+
+        /* Fixed size for emojis */
+        .emoji {
+            font-size: 50px; /* fixed size */
+            margin: 15px;
+        }
+
+        /* Container positioning examples */
+        .container {
+            width: 80%;
+            margin: 50px auto;
+            background-color: #fff;
+            padding: 20px;
+            border: 2px solid #0077b6;
+            border-radius: 12px;
+            position: relative; /* for absolute positioning */
+        }
+
+        .absolute-box {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #ffb703;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .relative-box {
+            position: relative;
+            top: 0;
+            left: 0;
+            background-color: #fb8500;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .fixed-box {
+            position: fixed;
+            bottom: 10px;
+            left: 10px;
+            background-color: #023047;
+            color: #fff;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .sticky-box {
+            position: sticky;
+            top: 0;
+            background-color: #219ebc;
+            color: #fff;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Emojis with Fixed Size</h1>
+    <p>Here are some emojis with a fixed size using CSS:</p>
+
+    <span class="emoji">😀</span>
+    <span class="emoji">🚀</span>
+    <span class="emoji">🌟</span>
+    <span class="emoji">🎯</span>
+    <span class="emoji">💻</span>
+
+    <div class="container">
+        <h2>CSS Positioning Examples</h2>
+        <p>Observe the boxes with different positioning:</p>
+
+        <!-- Sticky -->
+        <div class="sticky-box">Sticky Box (stays at top on scroll)</div>
+
+        <!-- Relative -->
+        <div class="relative-box">Relative Box (position relative to normal)</div>
+
+        <!-- Absolute -->
+        <div class="absolute-box">Absolute Box (position inside container)</div>
+    </div>
+
+    <!-- Fixed -->
+    <div class="fixed-box">Fixed Box (stays at bottom left)</div>
+
+</body>
+</html>

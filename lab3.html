@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Relative Positioning Example</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+
+        header, footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        /* Parent container */
+        .parent {
+            background-color: #ecf0f1;
+            border: 2px solid #bdc3c7;
+            padding: 20px;
+            position: relative; /* context for relative positioning */
+            height: 250px;
+        }
+
+        /* Child moved relative to parent */
+        .child-relative-parent {
+            background-color: #3498db;
+            color: white;
+            padding: 10px;
+            width: 250px;
+            position: relative;
+            top: 30px;   /* moves 30px down from original position */
+            left: 50px;  /* moves 50px right from original position */
+        }
+
+        /* Child moved relative to itself */
+        .child-relative-self {
+            background-color: #e74c3c;
+            color: white;
+            padding: 10px;
+            width: 250px;
+            position: relative;
+            top: 20px;    /* moves itself down */
+            left: 20px;   /* moves itself right */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Relative Positioning Demo</h1>
+    </header>
+
+    <main>
+        <div class="parent">
+            <h2>Parent Container</h2>
+
+            <div class="child-relative-parent">
+                I am moved relative to my parent
+            </div>
+
+            <div class="child-relative-self">
+                I am moved relative to myself
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Relative Positioning Example</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nearest Odd Number Finder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        input, button {
+            padding: 10px;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #219150;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Number Utility Website</h1>
+        <p>Find the Nearest Odd Number Easily</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Calculator</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Introduction Section -->
+        <section>
+            <h2>Welcome</h2>
+            <p>
+                This web page demonstrates a JavaScript program that accepts a number
+                from the user and displays the nearest odd number.
+            </p>
+        </section>
+
+        <!-- Odd Number Program Section -->
+        <section>
+            <h2>Nearest Odd Number Finder</h2>
+
+            <label>Enter a number:</label><br>
+            <input type="number" id="num" placeholder="Enter a number">
+            <br><br>
+            <button onclick="findOdd()">Find Nearest Odd</button>
+
+            <p id="result"></p>
+        </section>
+
+        <!-- Explanation Section -->
+        <section>
+            <h2>How It Works</h2>
+            <ul>
+                <li>If the entered number is odd, it is displayed directly.</li>
+                <li>If the number is even, the next odd number is shown.</li>
+                <li>The modulus (%) operator is used to check odd or even.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Number Utility Website</p>
+        <p>Designed using HTML, CSS, and JavaScript</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function findOdd() {
+            var n = parseInt(document.getElementById("num").value);
+
+            if (isNaN(n)) {
+                document.getElementById("result").innerHTML =
+                    "Please enter a valid number.";
+            }
+            else if (n % 2 !== 0) {
+                document.getElementById("result").innerHTML =
+                    "Nearest odd number is: " + n;
+            }
+            else {
+                document.getElementById("result").innerHTML =
+                    "Nearest odd number is: " + (n + 1);
+            }
+        }
+    </script>
+
+</body>
+</html>

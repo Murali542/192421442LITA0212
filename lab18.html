@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Portal</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+
+        header p {
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #0096c7;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            transition: 0.3s;
+            border-radius: 5px;
+        }
+
+        nav ul li a:hover {
+            background-color: #023e8a;
+        }
+
+        /* Container */
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #0077b6;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #0077b6;
+            padding-bottom: 5px;
+        }
+
+        /* Job Listing */
+        .job-card {
+            border: 1px solid #ddd;
+            border-left: 5px solid #0077b6;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .job-card:hover {
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .job-card h3 {
+            margin-bottom: 10px;
+            color: #023e8a;
+        }
+
+        .job-card p {
+            margin-bottom: 8px;
+        }
+
+        .job-card .apply-btn {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #0077b6;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .job-card .apply-btn:hover {
+            background-color: #023e8a;
+        }
+
+        /* Job Search Form */
+        .search-form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .search-form input, .search-form select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        .search-form button {
+            padding: 12px 25px;
+            background-color: #0077b6;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: 0.3s;
+        }
+
+        .search-form button:hover {
+            background-color: #023e8a;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 30px;
+            border-top: 3px solid #023e8a;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav ul li {
+                margin: 5px 0;
+            }
+
+            .container {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Job Portal</h1>
+        <p>Find your dream job easily!</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#search">Search Jobs</a></li>
+            <li><a href="#jobs">Job Listings</a></li>
+            <li><a href="#about">About Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Job Search Form -->
+    <div class="container" id="search">
+        <h2>Search Jobs</h2>
+        <form class="search-form">
+            <label for="jobtitle">Job Title</label>
+            <input type="text" id="jobtitle" placeholder="Enter job title">
+
+            <label for="location">Location</label>
+            <input type="text" id="location" placeholder="Enter city or country">
+
+            <label for="category">Category</label>
+            <select id="category">
+                <option value="">Select Category</option>
+                <option value="IT">IT</option>
+                <option value="Finance">Finance</option>
+                <option value="Marketing">Marketing</option>
+                <option value="HR">HR</option>
+            </select>
+
+            <button type="submit">Search</button>
+        </form>
+    </div>
+
+    <!-- Job Listings -->
+    <div class="container" id="jobs">
+        <h2>Latest Job Listings</h2>
+
+        <div class="job-card">
+            <h3>Front-End Developer</h3>
+            <p><strong>Company:</strong> Tech Solutions Inc.</p>
+            <p><strong>Location:</strong> New York, USA</p>
+            <p><strong>Salary:</strong> $60,000 - $80,000</p>
+            <a href="#" class="apply-btn">Apply Now</a>
+        </div>
+
+        <div class="job-card">
+            <h3>Marketing Manager</h3>
+            <p><strong>Company:</strong> Creative Minds</p>
+            <p><strong>Location:</strong> London, UK</p>
+            <p><strong>Salary:</strong> $50,000 - $70,000</p>
+            <a href="#" class="apply-btn">Apply Now</a>
+        </div>
+
+        <div class="job-card">
+            <h3>Data Analyst</h3>
+            <p><strong>Company:</strong> DataCorp</p>
+            <p><strong>Location:</strong> Bangalore, India</p>
+            <p><strong>Salary:</strong> $40,000 - $60,000</p>
+            <a href="#" class="apply-btn">Apply Now</a>
+        </div>
+
+    </div>
+
+    <!-- About Section -->
+    <div class="container" id="about">
+        <h2>About Job Portal</h2>
+        <p>
+            This Job Portal helps job seekers find their ideal employment opportunities and allows employers to post their job openings easily. 
+            The portal is built using modern HTML and CSS for an intuitive and visually appealing design.
+        </p>
+        <ul>
+            <li>Search jobs by title, location, or category.</li>
+            <li>View detailed job listings.</li>
+            <li>Apply to jobs directly through the portal.</li>
+            <li>Responsive design for mobile and desktop users.</li>
+        </ul>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Job Portal. All rights reserved.
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client View Counter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background-color: #f0f8ff;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .counter {
+            font-size: 40px;
+            margin-top: 30px;
+            color: #0077b6;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to My Website!</h1>
+    <p>You are visitor number:</p>
+    <div class="counter" id="visitorCount">0</div>
+
+    <script>
+        // Check if "visitCount" exists in localStorage
+        if (localStorage.getItem("visitCount")) {
+            // Increment existing count
+            localStorage.setItem("visitCount", Number(localStorage.getItem("visitCount")) + 1);
+        } else {
+            // Initialize count if not exists
+            localStorage.setItem("visitCount", 1);
+        }
+
+        // Display the visitor count
+        document.getElementById("visitorCount").innerText = localStorage.getItem("visitCount");
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Absolute Positioning Example</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        /* Parent container */
+        .container {
+            position: relative;
+            width: 400px;
+            height: 300px;
+            margin: 30px auto;
+            border: 2px solid black;
+            background-color: white;
+        }
+
+        /* Common style for both elements */
+        .box {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            color: white;
+            font-size: 20px;
+            text-align: center;
+            line-height: 150px;
+        }
+
+        /* First element */
+        .box1 {
+            top: 60px;
+            left: 90px;
+            background-color: blue;
+        }
+
+        /* Second element overlaps the first */
+        .box2 {
+            top: 90px;
+            left: 120px;
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Absolute Positioning – Overlapping Elements</h2>
+
+    <div class="container">
+        <div class="box box1">Element 1</div>
+        <div class="box box2">Element 2</div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Job Portal Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            margin: 0;
+            padding: 0;
+            color: #fff;
+        }
+
+        .container {
+            width: 50%;
+            margin: 50px auto;
+            background-color: rgba(255, 255, 255, 0.95);
+            color: #333;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            text-align: center;
+            color: #2575fc;
+            margin-bottom: 25px;
+        }
+
+        form label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+
+        form input, form select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        form button {
+            width: 100%;
+            padding: 12px;
+            background-color: #2575fc;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        form button:hover {
+            background-color: #6a11cb;
+        }
+
+        .error {
+            color: red;
+            font-size: 14px;
+            margin-top: -10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Job Portal Registration</h2>
+    <form id="jobPortalForm" onsubmit="return validateForm()">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your full name">
+        <div class="error" id="nameError"></div>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <div class="error" id="emailError"></div>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter your password">
+        <div class="error" id="passwordError"></div>
+
+        <label for="contact">Contact Number:</label>
+        <input type="text" id="contact" placeholder="Enter your contact number">
+        <div class="error" id="contactError"></div>
+
+        <label for="course">Course:</label>
+        <select id="course">
+            <option value="">Select Course</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Mechanical">Mechanical</option>
+            <option value="Business">Business</option>
+        </select>
+        <div class="error" id="courseError"></div>
+
+        <label for="year">Graduation Year:</label>
+        <input type="number" id="year" placeholder="Enter your graduation year">
+        <div class="error" id="yearError"></div>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+<script>
+    function validateForm() {
+        // Clear previous error messages
+        document.getElementById('nameError').innerText = "";
+        document.getElementById('emailError').innerText = "";
+        document.getElementById('passwordError').innerText = "";
+        document.getElementById('contactError').innerText = "";
+        document.getElementById('courseError').innerText = "";
+        document.getElementById('yearError').innerText = "";
+
+        // Get form values
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const password = document.getElementById('password').value;
+        const contact = document.getElementById('contact').value.trim();
+        const course = document.getElementById('course').value;
+        const year = document.getElementById('year').value.trim();
+
+        let isValid = true;
+
+        // Name validation
+        if (name === "") {
+            document.getElementById('nameError').innerText = "Please enter your full name.";
+            isValid = false;
+        }
+
+        // Email validation
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email)) {
+            document.getElementById('emailError').innerText = "Please enter a valid email address.";
+            isValid = false;
+        }
+
+        // Password validation (minimum 6 characters)
+        if (password.length < 6) {
+            document.getElementById('passwordError').innerText = "Password must be at least 6 characters long.";
+            isValid = false;
+        }
+
+        // Contact number validation (10 digits)
+        const contactPattern = /^\d{10}$/;
+        if (!contactPattern.test(contact)) {
+            document.getElementById('contactError').innerText = "Please enter a valid 10-digit contact number.";
+            isValid = false;
+        }
+
+        // Course selection validation
+        if (course === "") {
+            document.getElementById('courseError').innerText = "Please select your course.";
+            isValid = false;
+        }
+
+        // Graduation year validation (reasonable range)
+        const currentYear = new Date().getFullYear();
+        if (year === "" || year < currentYear || year > currentYear + 10) {
+            document.getElementById('yearError').innerText = "Please enter a valid graduation year.";
+            isValid = false;
+        }
+
+        return isValid; // Submit form only if valid
+    }
+</script>
+
+</body>
+</html>

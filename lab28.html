@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Web Page with Background</title>
+    <style>
+        /* Full-page background image */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: #fff;
+            background-image: url("https://cdn.pixabay.com/photo/2023/03/15/20/46/background-7855413_1280.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            line-height: 1.6;
+        }
+
+        /* Overlay to make text readable */
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.5);
+            min-height: 100vh;
+            padding: 50px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 60px;
+            margin: 0;
+            text-shadow: 2px 2px 10px #000;
+        }
+
+        header p {
+            font-size: 24px;
+            text-shadow: 1px 1px 5px #000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 25px;
+            margin: 0 10px;
+            background-color: rgba(0,0,0,0.4);
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: rgba(255,255,255,0.2);
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 0 auto 50px auto;
+            background-color: rgba(0,0,0,0.3);
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #ffd700;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(0,0,0,0.5);
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <header>
+            <h1>Welcome to My Website</h1>
+            <p>Explore, Learn, and Enjoy!</p>
+        </header>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <section>
+            <h2>About Us</h2>
+            <p>
+                This is a sample webpage with a full-page background image. 
+                You can add more content, sections, and features as needed. 
+                HTML and CSS are used to create a beautiful, responsive design.
+            </p>
+        </section>
+
+        <section>
+            <h2>Our Services</h2>
+            <p>
+                - Web Design and Development<br>
+                - Graphic Design<br>
+                - Digital Marketing<br>
+                - SEO Optimization<br>
+            </p>
+        </section>
+
+        <section>
+            <h2>Contact Us</h2>
+            <p>
+                Email: contact@example.com<br>
+                Phone: +123 456 7890<br>
+                Address: 123 Main Street, City, Country
+            </p>
+        </section>
+
+        <footer>
+            &copy; 2025 My Website. All Rights Reserved.
+        </footer>
+    </div>
+</body>
+</html>

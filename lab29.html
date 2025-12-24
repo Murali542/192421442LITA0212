@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            margin: 0;
+            padding: 0;
+            color: #fff;
+        }
+
+        .container {
+            width: 50%;
+            margin: 50px auto;
+            background-color: rgba(255,255,255,0.95);
+            color: #333;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            text-align: center;
+            color: #1e3c72;
+            margin-bottom: 25px;
+        }
+
+        form label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+
+        form input, form select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        form button {
+            width: 100%;
+            padding: 12px;
+            background-color: #1e3c72;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        form button:hover {
+            background-color: #2a5298;
+        }
+
+        .display-data {
+            margin-top: 30px;
+            background-color: #e7f3fe;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .display-data h3 {
+            color: #1e3c72;
+            margin-bottom: 15px;
+        }
+
+        .display-data p {
+            margin: 5px 0;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 90%;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Employee Registration Form</h2>
+    <form id="employeeForm">
+        <label for="name">Employee Name:</label>
+        <input type="text" id="name" placeholder="Enter full name" required>
+
+        <label for="id">Employee ID:</label>
+        <input type="text" id="id" placeholder="Enter Employee ID" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter email address" required>
+
+        <label for="department">Department:</label>
+        <select id="department" required>
+            <option value="">Select Department</option>
+            <option value="HR">HR</option>
+            <option value="IT">IT</option>
+            <option value="Finance">Finance</option>
+            <option value="Marketing">Marketing</option>
+        </select>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" required>
+
+        <label for="position">Position:</label>
+        <input type="text" id="position" placeholder="Enter position" required>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <div class="display-data" id="displayData" style="display:none;">
+        <h3>Employee Details:</h3>
+        <p id="displayName"></p>
+        <p id="displayID"></p>
+        <p id="displayEmail"></p>
+        <p id="displayDept"></p>
+        <p id="displayDOB"></p>
+        <p id="displayPosition"></p>
+    </div>
+</div>
+
+<script>
+    const form = document.getElementById('employeeForm');
+    const displayData = document.getElementById('displayData');
+
+    form.addEventListener('submit', function(e){
+        e.preventDefault(); // Prevent form submission
+
+        // Collect input values
+        const name = document.getElementById('name').value;
+        const id = document.getElementById('id').value;
+        const email = document.getElementById('email').value;
+        const department = document.getElementById('department').value;
+        const dob = document.getElementById('dob').value;
+        const position = document.getElementById('position').value;
+
+        // Display the collected data
+        document.getElementById('displayName').innerText = "Name: " + name;
+        document.getElementById('displayID').innerText = "Employee ID: " + id;
+        document.getElementById('displayEmail').innerText = "Email: " + email;
+        document.getElementById('displayDept').innerText = "Department: " + department;
+        document.getElementById('displayDOB').innerText = "Date of Birth: " + dob;
+        document.getElementById('displayPosition').innerText = "Position: " + position;
+
+        displayData.style.display = 'block';
+    });
+</script>
+
+</body>
+</html>

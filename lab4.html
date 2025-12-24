@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #74ebd5, #acb6e5);
+        }
+
+        header {
+            background-color: #34495e;
+            color: #ecf0f1;
+            text-align: center;
+            padding: 30px 0;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        header p {
+            margin: 5px 0 0 0;
+            font-size: 18px;
+            color: #bdc3c7;
+        }
+
+        nav {
+            text-align: center;
+            background-color: #2c3e50;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: #ecf0f1;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+        .container {
+            max-width: 700px;
+            background-color: #fff;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .container h2 {
+            text-align: center;
+            color: #34495e;
+            margin-bottom: 25px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin: 10px 0 5px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        input[type="text"],
+        input[type="tel"],
+        textarea,
+        select {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            margin-bottom: 15px;
+            transition: 0.3s;
+        }
+
+        input[type="text"]:focus,
+        input[type="tel"]:focus,
+        textarea:focus,
+        select:focus {
+            border-color: #3498db;
+            box-shadow: 0 0 5px #3498db;
+            outline: none;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        select {
+            cursor: pointer;
+        }
+
+        button {
+            padding: 15px;
+            font-size: 18px;
+            background: linear-gradient(135deg, #3498db, #9b59b6);
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #9b59b6, #3498db);
+            transform: translateY(-3px);
+        }
+
+        footer {
+            background-color: #34495e;
+            color: #ecf0f1;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+            box-shadow: 0 -5px 10px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Organization Employee Registration</h1>
+        <p>Fill in the details to register employees</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Employees</a>
+        <a href="#">Departments</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Registration Form Container -->
+    <div class="container">
+        <h2>Employee Registration Form</h2>
+        <form action="#" method="post">
+            <label for="name">Employee Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter employee name" required>
+
+            <label for="id">Employee ID:</label>
+            <input type="text" id="id" name="id" placeholder="Enter employee ID" required>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" rows="3" placeholder="Enter employee address" required></textarea>
+
+            <label for="department">Department:</label>
+            <input type="text" id="department" name="department" placeholder="Enter department" required>
+
+            <label for="mobile">Mobile Number:</label>
+            <input type="tel" id="mobile" name="mobile" placeholder="Enter mobile number" pattern="[0-9]{10}" required>
+
+            <label for="city">Select City:</label>
+            <select id="city" name="city" required>
+                <option value="">--Select City--</option>
+                <option value="New York">New York</option>
+                <option value="Los Angeles">Los Angeles</option>
+                <option value="Chicago">Chicago</option>
+                <option value="Houston">Houston</option>
+                <option value="Miami">Miami</option>
+            </select>
+
+            <button type="submit">Register Employee</button>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Organization Name. All Rights Reserved.
+    </footer>
+
+</body>
+</html>

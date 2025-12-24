@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Float Position Example</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Header */
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .header h1 {
+            margin: 0;
+        }
+
+        .header p {
+            margin: 5px 0 0 0;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 20px;
+        }
+
+        /* Boxes */
+        .box {
+            width: 45%;
+            padding: 20px;
+            margin: 10px;
+            background-color: #3498db;
+            color: white;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        /* Float positioning */
+        .left-box {
+            float: left;
+        }
+
+        .right-box {
+            float: right;
+        }
+
+        /* Clear float */
+        .clearfix {
+            clear: both;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Float Position Example</h1>
+        <p>Two elements floating next to each other using CSS float</p>
+    </header>
+
+    <main class="main-content">
+        <div class="box left-box">
+            <h2>Left Box</h2>
+            <p>This is the left box. It is floated to the left.</p>
+        </div>
+
+        <div class="box right-box">
+            <h2>Right Box</h2>
+            <p>This is the right box. It is floated to the right.</p>
+        </div>
+
+        <div class="clearfix"></div> <!-- Clears the float -->
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Float Example Webpage</p>
+    </footer>
+
+</body>
+</html>
